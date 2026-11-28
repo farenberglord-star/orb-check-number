@@ -1,0 +1,7 @@
+{
+  "tool": "check_number",
+  "claim": "Bitcoin costs about 90000 dollars today",
+  "verdict": "not_measured_by_orb_studio",
+  "measurements": [],
+  "note": "Captured before the 28 Nov 2026 fix that taught the matcher the word 'costs'; the same claim is now compared with the Kraken hourly close. 'not_measured_by_orb_studio' means unverified, not false."
+}

@@ -1,0 +1,22 @@
+{
+  "tool": "check_number",
+  "claim": "The ECB deposit rate is 2 percent today",
+  "verdict": "mismatch",
+  "measurements": [
+    {
+      "id": "ecb_deposit_rate",
+      "label": "ECB deposit rate (%)",
+      "ours": 2.5,
+      "unit": "%",
+      "at": "2026-11-28",
+      "source": "ECB Data Portal",
+      "url": "https://data.ecb.europa.eu",
+      "claimed": 2,
+      "diff_pct": -20,
+      "result": "mismatch"
+    }
+  ],
+  "checked_at": "2026-11-28T10:57:21.765Z",
+  "measures": "BTC/ETH/XRP/SOL price (Kraken hourly close, ECB EUR/USD), BTC funding rate and open interest (Kraken Futures), Bitcoin fast fee (mempool.space), ECB deposit rate, EUR/USD, German day-ahead power price now.",
+  "rule": "A sensor older than its tolerance is not used for judging. 'not_measured_by_orb_studio' means unverified, not false. One number, one moment: prices move, and an hourly close can differ from the live price by a percent or two."
+}
